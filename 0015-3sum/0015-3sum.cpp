@@ -27,6 +27,7 @@ public:
         for(auto it : st){
             ans.push_back(it);
         }
+        cout<<"check";
         return ans;
     }
 };
