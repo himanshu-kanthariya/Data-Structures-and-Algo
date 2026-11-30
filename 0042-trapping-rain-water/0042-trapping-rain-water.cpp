@@ -1,24 +1,20 @@
 class Solution {
 public:
-    int trap(vector<int>& h) 
-    {
-    vector<int> temp1;
-    vector<int> temp2;
-    int max1 = h[0] , max2 = h[h.size()-1];
-    for(int i = 0 ; i < h.size() ; i++)
-    {
-      max1 = max(max1,h[i]);
-      temp1.push_back(max1-h[i]);
-      max2 = max(max2,h[h.size()-i-1]);
-      temp2.push_back(max2-h[h.size()-i-1]);
-    }
-   reverse(temp2.begin(),temp2.end());
-    int ans = 0;
-    for(int i = 0 ; i < h.size() ; i++)
-    {
-        cout<<temp2[i]<<" ";
-        ans+=min(temp1[i],temp2[i]);
-    }
-return ans;
+    int trap(vector<int>& height) {
+        int n = height.size() ;
+        int lMax = 0 , rMax = 0, ans = 0 , l = 0 , r = n-1;
+        while(l<=r){
+            if(height[l]<height[r]){
+                lMax = max(lMax,height[l]);
+                if(lMax-height[l] >0) ans+=lMax-height[l];
+                 l++;
+            }
+            else{
+                rMax = max(rMax , height[r]);
+                if(rMax-height[r] > 0) ans+=rMax-height[r];
+                r--;
+            }
+        }
+        return ans;
     }
 };
