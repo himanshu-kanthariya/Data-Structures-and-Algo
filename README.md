@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0042-trapping-rain-water) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0001-two-sum) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1357-apply-discount-every-n-orders) |
