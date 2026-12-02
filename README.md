@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0560-subarray-sum-equals-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1357-apply-discount-every-n-orders) |
 ## Two Pointers
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0560-subarray-sum-equals-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1357-apply-discount-every-n-orders) |
 ## Counting
@@ -121,4 +123,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0560-subarray-sum-equals-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0930-binary-subarrays-with-sum) |
+## Sliding Window
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0930-binary-subarrays-with-sum) |
 <!---LeetCode Topics End-->
