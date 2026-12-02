@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1357-apply-discount-every-n-orders) |
 ## Two Pointers
 |  |
@@ -24,9 +25,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -36,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1357-apply-discount-every-n-orders) |
 ## Counting
 |  |
@@ -94,4 +98,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1201-ugly-number-iii) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
