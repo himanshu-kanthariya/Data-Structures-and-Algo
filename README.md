@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0128-longest-consecutive-sequence) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1357-apply-discount-every-n-orders) |
