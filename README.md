@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0560-subarray-sum-equals-k) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
 ## Depth-First Search
 |  |
@@ -127,5 +129,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0930-binary-subarrays-with-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0930-binary-subarrays-with-sum) |
 <!---LeetCode Topics End-->
