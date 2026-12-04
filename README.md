@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0152-maximum-product-subarray) |
+| [0162-find-peak-element](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0162-find-peak-element) |
 | [0229-majority-element-ii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0930-binary-subarrays-with-sum) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0162-find-peak-element) |
 | [1201-ugly-number-iii](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
