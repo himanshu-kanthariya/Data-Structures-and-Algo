@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0088-merge-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/himanshu-kanthariya/Data-Structures-and-Algo/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
